@@ -1,0 +1,28 @@
+
+
+services:
+  web:
+    container_name: actividad_maestria_web
+    build: . 
+    ports:
+      - "3000:3000"
+    networks:
+      - network_maestria
+    depends_on:
+      - mongo
+  mongo:
+    container_name: actividad_maestria_db
+    hostname: mongo
+    image: mongo:latest
+    ports:
+      - "27017:27017"
+    networks:
+      - network_maestria
+    volumes:
+      - mongo-data:/data/db
+volumes:
+  mongo-data:
+networks:
+  network_maestria:
+    driver: bridge
+
