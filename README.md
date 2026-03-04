@@ -6,7 +6,7 @@ Aplicación de gestión de tareas desarrollada con Node.js + Express + MongoDB.
 
 Docker Compose versión **3.8 o superior**
 
-Levantar los srvicios:
+Levantar los servicios:
 
 docker compose up --build -d
 
@@ -18,5 +18,7 @@ http://localhost:3000
 
 
 Autor: Raymundo Avila
+
 Universidad: EP Newman
+
 Última actualización: 3 de marzo de 2026
