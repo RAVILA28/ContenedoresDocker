@@ -9,10 +9,6 @@ yarn-error.log
 # Environment
 .env
 
-# Logs
-logs/
-*.log
-
 # IDEs
 .vscode/
 .idea/

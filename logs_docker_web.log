@@ -1,0 +1,6 @@
+actividad_maestria_web  | 
+actividad_maestria_web  | > docker_1@1.0.0 start
+actividad_maestria_web  | > node server.js
+actividad_maestria_web  | 
+actividad_maestria_web  | listening on port 3000!
+actividad_maestria_web  | Connected to MongoDB
